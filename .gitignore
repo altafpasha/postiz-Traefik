@@ -1,0 +1,42 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Docker volumes data
+postgres-volume/
+postiz-redis-data/
+postiz-config/
+postiz-uploads/
+
+# Traefik SSL certificates
+acme.json
+
+# Temporal dynamic config (created at runtime)
+# dynamicconfig/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Node (if building locally)
+node_modules/
+.next/
+dist/
+build/
+
+# Misc
+*.tmp
+*.bak
+dynamicconfig
+DEPLOYMENT_FIXES.md
